@@ -6,20 +6,20 @@
 
 ## Project Overview
 
-- Briefly describe the purpose of the project.
-- Explain the story you are telling through the webpage and the key interactive elements.
+- This project takes you through a very short and simplified version of my day, with eye-catching colors that go through a seamless transition as you vertically scroll the page.
+
 
 ## Figma Design
 
-- Provide a link to the Figma design of the webpage.
+https://www.figma.com/design/1Zzr94lEfLO5R0wuUSDoA0/MEDP-33100---Project-1-Designs?node-id=0-1&p=f&t=ro7c5qeEFyTm7M9w-0
 
 ## Features
 
 - List the key features of the project, including:
-    - **Animations**: Describe the animations you implemented (e.g., CSS transitions, GSAP effects).
-    - **Sound Effects**: Specify where sound effects are used and how they enhance the user experience.
-    - **User-triggered Events**: Explain how users interact with the page (e.g., clicking, scrolling, hovering) and how the page responds.
-    - **Responsive Design**: Explain how the design adapts to different devices (e.g., desktop, tablet, mobile).
+    - **Animations**: CSS transitions: text fade in, shifting of elements when sidebar is enabled, sidebar slide-in.
+    - **Sound Effects**: Clicking "about" button. Makes it feel satisfying.
+    - **User-triggered Events**: Vertical scroll to progress schedule, 3-colors transition. Hover over text for image popup. When page loads, automatic pop-up let's user know to hover.
+    - **Responsive Design**: Smaller font, image and text repositioning.
 
 ## Technologies Used
 
@@ -30,9 +30,34 @@
 
 ## Credits
 
-- List any third-party assets used in the project (e.g., sound effects, images, fonts) and provide proper attribution.
-- Acknowledge any resources, tutorials, or references you used to help complete the project.
+- Images: 
+    - can't sleep: https://openclipart.org/detail/333193/cant-sleep
+    - Sun: https://www.vecteezy.com/png/9665546-sun-clipart-illustration 
+    - Moon: https://4vector.com/free-vector/the-moon-clip-art-119980 
+    - getting up: https://kidsermons.com/2012/06/get-up-little-girl
+    - school: https://www.school-clipart.com/free-download/schoolhouse-16
+    - work: https://creazilla.com/search/clipart/hard%20work 
+- Sound: 
+    - https://freesound.org/people/satrebor/sounds/113218 
+- ChatGPT
+- w3 schools: 
+    - documentElement: https://www.w3schools.com/jsref/prop_document_documentelement.asp
+    - scrollY: https://www.w3schools.com/jsref/prop_win_scrolly.asp#gsc.tab=0
+    - alert: https://www.w3schools.com/jquery/jquery_events.asp 
+    - set timeout: https://www.w3schools.com/jsref/met_win_settimeout.asp 
+    - mobile: https://www.w3schools.com/html/html_mobile.asp 
+    - querySelector: https://www.w3schools.com/jsref/met_document_queryselector.asp
+    - classlist: https://www.w3schools.com/jsref/prop_element_classlist.asp 
+    - css animation: https://www.w3schools.com/css/css3_animations.asp 
+
 
 ## Future Enhancements
 
-- List any features you would’ve liked to add if given more time
+- More text, incorporate unique typography
+- Custom pop up rather than just using the browser default
+- More appealing assets
+- Background music 
+- More unique interactivity, rather than just scrolling vertically
+- Have text fade in as user scrolls to feel more dynamic 
+- More time, please. 
+
