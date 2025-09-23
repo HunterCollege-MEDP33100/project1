@@ -25,7 +25,7 @@ https://www.figma.com/design/1Zzr94lEfLO5R0wuUSDoA0/MEDP-33100---Project-1-Desig
 
 - List the technologies and tools used in the project:
     - **Languages**: HTML, CSS, JavaScript
-    - **Libraries**: (e.g., GSAP for animations)
+    - **Libraries**: N/A
     - **Other**: GitHub Pages for hosting, Figma for design
 
 ## Credits
