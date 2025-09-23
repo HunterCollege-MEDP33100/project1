@@ -1,0 +1,233 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.about-me {
+    top: 0;
+    left: 0;
+    background-color: #ffffff;
+    position: fixed;
+    height: 100vh;
+    width: 20%;
+    transform: translateX(-120%);
+    transition: transform 0.5s ease;
+    z-index: 999;
+    padding-left: 1em;
+    padding-top: 3.5em;
+}
+
+.about-me.open {
+    transform: translateX(0);
+}
+
+.about-button {
+    position: fixed;
+    top: 1rem;
+    border: none;
+    padding: 1rem;
+    background: white;
+    z-index: 1000;
+    border-radius: 1em;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0%;
+    }
+
+    to {
+
+        opacity: 100%;
+    }
+}
+
+
+.timeline {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    row-gap: 1em;
+    width: 60%;
+    max-width: 70%;
+    font-size: 5vw;
+    margin: 0 auto;
+    transition: transform 0.5s ease;
+    animation-name: fadeIn;
+    animation-duration: 1.5s;
+    animation-direction: normal;
+}
+
+
+.timeline-line {
+    content: '';
+    position: fixed;
+    width: 5px;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    height: 100vh;
+    animation-name: fadeIn;
+    animation-duration: 1.5s;
+    animation-direction: normal;
+    transition: transform 0.5s ease;
+}
+
+
+.timeline-line.shifted {
+    transform: translateX(10vw);
+}
+
+.timeline.shifted {
+    transform: translateX(17%);
+}
+
+.event-left {
+    width: 50%;
+    margin-left: -10%;
+    text-align: right;
+    cursor: crosshair;
+}
+
+.event-right {
+    width: 50%;
+    margin-left: 60%;
+    text-align: left;
+    cursor: crosshair;
+}
+
+#first img,
+#second img,
+#third img,
+#fourth img,
+#fifth img,
+#last img {
+    width: 100%;
+    max-width: 3em;
+    opacity: 0;
+    position: absolute;
+}
+
+#first:hover img,
+#second:hover img,
+#third:hover img,
+#fourth:hover img,
+#fifth:hover img,
+#last:hover img {
+    opacity: 1;
+}
+
+#first:hover img {
+    top: 6%;
+    left: 0.5rem;
+}
+
+
+#second:hover img {
+    top: 8.5em;
+    left: 10em
+}
+
+#third:hover img {
+    left: 1.5em;
+    top: 16.5em;
+}
+
+
+#fourth:hover img {
+    left: 7em;
+    top: 22.7em;
+}
+
+
+#fifth:hover img {
+    top: 27em;
+    left: -1em;
+}
+
+
+#last:hover img {
+    top: 94%;
+    left: 9.5em;
+}
+
+@media (max-width: 800px) {
+
+    .timeline {
+        font-size: 50px;
+    }
+
+    .event-left,
+    .event-right {
+        max-width: 40%;
+    }
+
+    #third {
+        text-align: left;
+        left: -0.5em
+    }
+
+    #first,
+    #second,
+    #third,
+    #fourth,
+    #fifth,
+    #last {
+        position: relative;
+    }
+
+    #first img,
+    #second img,
+    #third img,
+    #fourth img,
+    #fifth img,
+    #last img {
+        width: 100%;
+        max-width: 2em;
+        opacity: 0;
+        position: absolute;
+    }
+
+    #first:hover img,
+    #second:hover img,
+    #third:hover img,
+    #fourth:hover img,
+    #fifth:hover img,
+    #last:hover img {
+        opacity: 1;
+    }
+
+    #first:hover img {
+        top: 2em;
+        left: -.5em;
+    }
+
+
+    #second:hover img {
+        top: 3.5em;
+        left: 1.5em
+    }
+
+    #third:hover img {
+        left: 1.5em;
+        top: 6em;
+    }
+
+
+    #fourth:hover img {
+        left: .4em;
+        top: 4.6em;
+    }
+
+
+    #fifth:hover img {
+        top: 3.5em;
+        left: 0.5em;
+    }
+
+
+    #last:hover img {
+        top: 4em;
+        left: 2.5em;
+    }
+
+}
