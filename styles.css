@@ -24,7 +24,7 @@ body {
 }
 
 .hero h1 {
-    font-family: 'Sonsie One', cursive;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
     font-size: 4rem;
     margin-bottom: 1rem;
     color: rgb(162, 251, 74);
