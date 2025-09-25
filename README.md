@@ -2,7 +2,8 @@
 
 ## Live Demo
 
-- Include a link to the live version of the project hosted on GitHub Pages.
+
+https://b444a.github.io/project1/ 
 
 ## Project Overview
 The purpose of this project is the highlight how makeup styles have evolved throughout the years. I want the user to scroll through this and experience the change
