@@ -1,0 +1,485 @@
+@import url('https://fonts.googleapis.com/css2?family=Lavishly+Yours&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Quintessential&display=swap');
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+body {
+    background-image: url(assets/emptyroom.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+.open{
+    display: none;
+}
+
+.taken{
+    display: none;
+}
+.plugged{
+    display: none;
+}
+
+.tvon{
+    display: none;
+}
+
+.opencabinet{
+    display: none;
+}
+
+#ending{
+  display: none;
+  position: fixed; 
+  z-index: 1000; 
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  color: #b4b4b4;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+    background: linear-gradient(45deg, #401358, #000000);
+    background-size: 300% 300%;
+	animation: gradient 4s ease infinite;  margin: auto;
+}
+
+.star {
+  position: absolute;
+  background: white;
+  border-radius: 50%;
+  opacity: 0.8;
+  pointer-events: none; 
+  z-index: 0; 
+}
+
+.endcontent > p{
+    margin-left: 4em;
+    margin-right: 4em;
+    font-size: 2.5em;
+}
+
+.endcontent > h2{
+    font-size: 2.75em;
+}
+/*POPUP CSS TAKEN FROM CHAT GPT*/
+.popup-container {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stays in place even when scrolling */
+  z-index: 1000; /* Ensures it's on top of other content */
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7); /* Dark, semi-transparent background */
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-content {
+    background: linear-gradient(-45deg, #eef07a, #75152d);
+    background-size: 200% 150%;
+	animation: gradient 4s ease infinite;  margin: auto;
+  padding: 20px;
+  border: 3px solid #5c0000;
+  width: 80%;
+  max-width: 500px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  text-align: center;
+  position: relative;
+  top: 0%;
+  border-radius: 10px;
+}
+
+@keyframes gradient {
+	0% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0% 50%;
+	}
+}
+
+#closePopup {
+  background-color: #352121;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  margin-top: 15px;
+    font-style: normal;
+    font-size: 2em;
+    border-radius: .5em;
+    transition: all, .2s;
+    font-family: "Quintessential", serif;
+
+}
+
+#closePopup:hover{
+    background-color: #a34b4b;
+}
+
+.popup-content > h2{
+  font-family: "Lavishly Yours", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 4em;
+}
+
+.popup-content > p{
+  font-family: "Quintessential", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1.5em;
+}
+
+/*SAFE PASSWORD*/
+#safepassword{
+    z-index: 3;
+    display: none;
+    background-color: #0f0e0e;
+}
+
+.numpad-container {
+  max-width: 200px;
+  margin: 20px auto;
+  text-align: center;
+  
+}
+
+.pin{   
+  background-color: rgba(0, 0, 0, 0.7);
+  padding-top: 0.5em;
+  padding-bottom: 0.5em;
+  width: 250px; /* Use fixed width instead of % for better control */
+  
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* Perfect centering */
+  
+  z-index: 900;
+  border-radius: 10px;
+}
+
+#numpad-display {
+  width: 100%;
+  font-size: 1.5rem;
+  text-align: right;
+  margin-bottom: 10px;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.numpad-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.numpad-btn {
+  padding: 20px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  background: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: all, 0.2s;
+}
+
+.numpad-btn:hover {
+  background: #ddd;
+}
+
+.door{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -30%);
+    z-index: 1;
+}
+
+.door > img{
+    width: 25em;
+}
+
+
+.cabinet{
+    z-index: 1;
+    position: fixed;
+    top: 25%;
+    left: 30%;
+}
+
+.cabinet > img {
+    width: 12em;
+}
+
+.interact:hover{
+    cursor: pointer;
+}
+
+.tv > img{
+    width: 15em;
+    z-index: 2;
+    position: fixed;
+    top: 20%;
+    right: 30%;
+}
+
+.outlet{
+    z-index: 2;
+    position: fixed;
+    top: 30%;
+    right: 30%;
+}
+ 
+.outlet > img{
+    width: 2em;
+}
+
+.safe > img{
+    z-index: 2;
+    width: 10em;
+    position: fixed;
+    bottom: 15%;
+    right: 30%;
+}
+
+.desk > img{
+    z-index: 2;
+    width: 30em;
+    position: fixed;
+    bottom: 5%;
+    left: 15%;
+}
+@media only screen and (max-width: 1920) and (max-height: 1080){
+    .desk > img{
+        width: 33em;
+        left: 20%
+    }
+
+    .door {
+        top: 50%;
+    }
+}
+
+@media only screen and (max-width: 2560px) and (max-height: 1440px){
+    .desk{
+        bottom: 30%;
+        left: 50%;
+    }
+
+    .door{
+        top: 50%;
+    }
+}
+
+@media only screen and (min-width: 1300px){
+    .tv > img{
+        right: 20%;
+        top: 30%;
+        width: 20em;
+    }
+    
+    .cabinet{
+        left: 25%;
+    }
+    
+    .cabinet > img{
+        width: 15em;
+    }
+    .outlet{
+        top: 40%
+    }
+    .outlet > img{
+        width: 3em;
+    }
+}
+@media only screen and (max-width: 1300px){
+    .cabinet{
+        position: fixed;
+        top: 25%;
+        left: 20%;
+    }
+
+    .tv > img{
+        position: fixed;
+        top: 20%;
+        right: 20%;
+    }
+    
+    .desk > img{
+        bottom: 5%;
+        left: 5%;
+    }
+
+    .safe > img{
+        bottom: 15%;
+        right: 15%;
+    }
+
+}
+
+@media only screen and (max-width: 1100px){
+    .desk > img{
+        bottom: 5%;
+        left: 0%;
+    }
+}
+
+@media only screen and (max-width: 1000px){
+    .cabinet{
+        position: fixed;
+        top: 25%;
+        left: 20%;
+}
+
+    .tv > img{
+    position: fixed;
+    top: 20%;
+    right: 15%;
+}
+    .desk > img{
+        width: 27em;
+        bottom: 8%;
+        left: 0%;
+    }
+}
+
+@media only screen and (max-width: 900px){
+    .cabinet{
+        position: fixed;
+        top: 25%;
+        left: 10%;
+}    
+    .tv > img{
+        position: fixed;
+        top: 20%;
+        right: 10%;
+}    
+    .desk > img{
+        width: 27em;
+        left: -8%;
+    }
+}
+
+@media only screen and (max-width: 800px){
+    .cabinet{
+        position: fixed;
+        top: 25%;
+        left: 10%;
+}
+    .tv > img{
+        position: fixed;
+        top: 20%;
+        right: 5%;
+}
+
+    .desk > img{
+        left: -13%;
+    }
+
+    .safe > img{
+        right: 5%;
+    }
+}
+
+@media only screen and (max-width: 700px){
+    .cabinet{
+        position: fixed;
+        top: 25%;
+        left: 0%;
+    }
+    .tv > img{ 
+        position: fixed;
+        top: 20%;
+        right: 0%;
+}    
+    .outlet{
+        right: 25%;
+    }
+    .desk > img{
+        left: -18%;
+    }
+}
+
+@media only screen and (max-width: 650px){
+    .desk > img{
+        left: -24%;
+    }
+}
+
+@media only screen and (max-width: 600px){
+    .cabinet{
+        position: fixed;
+        top: 25%;
+        left: 0%;
+    }
+    .cabinet > img {
+        width: 10em;
+    }
+    .tv > img {
+        width: 15em;
+    }
+
+    .outlet{
+        right: 20%;
+    }
+    .desk > img{
+        left: -30%;
+    }
+
+    .safe > img{
+        width: 8em;
+        right: 0%;
+        bottom: 20%;
+    }
+}
+
+@media only screen and (max-width:550px){
+    .desk > img{
+        left: -35%;
+    }
+}
+
+@media only screen and (max-width: 510px){
+    .door > img{
+        width: 20em;
+    }
+
+    .door{
+        position: fixed;
+        bottom: 30%;
+        left: 50%;   
+    }
+
+    .desk > img{
+        width: 22em;
+        bottom: 13%;
+    }
+
+    .safe > img{
+        width: 6.5em;
+    }
+}
+
+@media only screen and (max-width: 410px){
+    .cabinet{
+        position: fixed;
+        top: 25%;
+        left: -5%;
+    }
+    .desk > img{
+        width: 20em;
+        bottom: 13%;
+    }
+}

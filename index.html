@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <audio id="bgMusic" loop>
+        <source src="assets/music/music.mp3" type="audio/mpeg">
+    </audio>
+    <div id="myPopup" class="popup-container">
+        <div class="popup-content">
+            <h2><b>Escape the Room!</b></h2>
+            <p>You awake to find yourself in a rather empty room with limited
+            knowledge of what happened and how you got here. Click around
+            and see if there's anyway to find the <b>key</b>!
+            It's up to you to escape this room and go back home!
+            </p>
+            <button id="closePopup">I understand and am ready to escape.</button>
+        </div>
+    </div>
+    <div id="ending" class="endscreen">
+        <div class="endcontent">
+            <h2>YOU MADE IT!</h2>
+            <p>You managed to escape the room just in time! Had you taken
+            any longer you would've died. You run back home and never look back. 
+            Congratulations!
+            </p>
+            <h2>
+                Thank you for playing!
+            </h2>
+        </div>
+    </div>
+    <div id="safepassword" class="pin">
+        <div class="numpad-container">
+    <input type="text" id="numpad-display" placeholder="Enter Code" readonly>
+
+    <div class="numpad-grid">
+        <button class="numpad-btn">1</button>
+        <button class="numpad-btn">2</button>
+        <button class="numpad-btn">3</button>
+        <button class="numpad-btn">4</button>
+        <button class="numpad-btn">5</button>
+        <button class="numpad-btn">6</button>
+        <button class="numpad-btn">7</button>
+        <button class="numpad-btn">8</button>
+        <button class="numpad-btn">9</button>
+        <button class="numpad-btn">C</button>
+        <button class="numpad-btn">0</button>
+        <button class="numpad-btn">⏎</button>
+    </div>
+    </div>
+    </div>    
+    <div class="house">
+        <div class="desk">
+            <img src="assets/desk.png">
+        </div>
+        <div class="safe">
+            <img class="interact close" src="assets/CLOSEDSAFE.png">
+        </div>
+        <div class="safe">
+            <img class="interact open" src="assets/OPENSAFE1.png">
+        </div>
+        <div class="safe">
+            <img class="interact taken" src="assets/OPENSAFE2.png">
+        </div>
+        <div class="door">
+            <img class="interact" src="assets/door.png">
+        </div>
+        <div class="outlet unplugged">
+            <img class="interact" src="assets/outlet.png">
+        </div>
+        <div class="outlet plugged">
+            <img class="interact" src="assets/pluggedoutlet.png">
+        </div>
+        <div class="cabinet">
+            <img class="interact closedcabinet" src="assets/cabinet.png">
+        </div>
+        <div class="cabinet">
+            <img class="interact opencabinet" src="assets/cabinetopen.png">
+        </div>
+        <div class="tv">
+            <img src="assets/tv.png">
+        </div>
+        <div class="tv">
+            <img class="interact tvon" src="assets/tvon.png">
+        </div>
+
+
+    </div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+<script src="scripts.js" defer></script> 
+
+</body>
+
+</html> 
