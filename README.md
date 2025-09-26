@@ -2,13 +2,18 @@
 
 ## Live Demo
 
-- Include a link to the live version of the project hosted on GitHub Pages.
+- [https://legenddoros.github.io/project1](https://legenddoros.github.io/project1)
 
 ## Project Overview
 
 - Briefly describe the purpose of the project.
 - Explain the story you are telling through the webpage and the key interactive elements.
 
+This is a fictional poem like story used with simple back and forward and using diffferent animations
+with JS for background and text manipulation. 
+
+The story or poem shows two figures in a bleak sitation, the imagery gets intense as teh viewer clicks throughk,
+and ends with soothig colors, sounds and a positive message.
 ## Figma Design
 
 - Provide a link to the Figma design of the webpage.
@@ -17,8 +22,10 @@
 
 - List the key features of the project, including:
     - **Animations**: Describe the animations you implemented (e.g., CSS transitions, GSAP effects).
-    - **Sound Effects**: Specify where sound effects are used and how they enhance the user experience.
-    - **User-triggered Events**: Explain how users interact with the page (e.g., clicking, scrolling, hovering) and how the page responds.
+    - 
+    - **Sound Effects**: Rain and Bird Chirping effects create moods within the story.
+    - 
+    - **User-triggered Events**: User clicks a main page to enter that triggers the initial sound.  The user can manuever back and forward by clicking on buttons.
     - **Responsive Design**: Explain how the design adapts to different devices (e.g., desktop, tablet, mobile).
 
 ## Technologies Used
@@ -27,12 +34,11 @@
     - **Languages**: HTML, CSS, JavaScript
     - **Libraries**: (e.g., GSAP for animations)
     - **Other**: GitHub Pages for hosting, Figma for design
-
+       Used GIFs. 
 ## Credits
 
-- List any third-party assets used in the project (e.g., sound effects, images, fonts) and provide proper attribution.
-- Acknowledge any resources, tutorials, or references you used to help complete the project.
+- All original artwork, Legend Doro.
 
 ## Future Enhancements
 
-- List any features you would’ve liked to add if given more time
+- I would like to experient with stop frame motion animation.  I would also like to perfect my use of GIFs.  Which i think worked really well here.
