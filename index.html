@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty Through Time: A Century of Makeup</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lora:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Sarina&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+   
+    <section class="hero" id="hero">
+        <h1>Beauty Through Time</h1>
+        <p>A Century of Makeup Evolution</p>
+        <button class="cta-button" onclick="startJourney()"> Click To Begin Your Journey</button>
+    </section>
+
+    <div class="timeline-container" id="timeline-container" style="display: none;">
+        <div class="timeline">
+            <div class="timeline-item active" data-decade="1920s">1920s</div>
+            <div class="timeline-item" data-decade="1950s">1950s</div>
+            <div class="timeline-item" data-decade="1960s">1960s</div>
+            <div class="timeline-item" data-decade="1970s">1970s</div>
+            <div class="timeline-item" data-decade="1980s">1980s</div>
+            <div class="timeline-item" data-decade="1990s">1990s</div>
+            <div class="timeline-item" data-decade="2000s">2000s</div>
+            <div class="timeline-item" data-decade="2010s">2010s</div>
+            <div class="timeline-item" data-decade="2020s">2020s</div>
+        </div>
+    </div>
+
+   
+    <div id="content-container">
+       
+        <section class="content-section active" data-decade="1920s">
+            <div class="image-container">
+                <div class="makeup-image" style="background: linear-gradient(45deg, #8B0000, #FFD700);">
+                    <span>Flapper Era<br>Bold Lips & Kohl Eyes</span>
+                    <img src="images/flapper1.jpg" alt="1920s Flapper Makeup" class="era-img flapper-img">
+                </div>
+            </div>
+            <div class="decade-info">
+                <h2>1920s</h2>
+                <ul class="characteristics">
+                    <li><strong>Dark Kohl-rimmed Eyes:</strong> Heavy black eyeliner creating dramatic, smoky effects</li>
+                    <li><strong>Cupid's Bow Lips:</strong> Small, bee-stung lips in deep reds and burgundy</li>
+                    <li><strong>Pale Complexion:</strong> Powder-white skin was the ideal</li>
+                    <li><strong>Thin Eyebrows:</strong> Plucked to nearly non-existent, drawn in thin lines</li>
+                </ul>
+                <div class="context">
+                    The Roaring Twenties brought rebellion against Victorian beauty standards. Flappers embraced bold, theatrical makeup that shocked the older generation. This era introduced makeup as a symbol of women's liberation and independence.
+                </div>
+                <div class="navigation-buttons">
+                    <button class="nav-btn" disabled>Previous</button>
+                    <button class="nav-btn" onclick="nextDecade()">Next Era</button>
+                </div>
+            </div>
+        </section>
+
+      
+        <section class="content-section" data-decade="1950s">
+            <div class="image-container">
+                <div class="makeup-image" style="background: linear-gradient(45deg, #FF69B4, #FF1493);">
+                    <span>Pin-Up Glamour<br>Red Lips & Winged Liner</span>
+                    <img src="images/pinup1.jpg" alt="1950s Pinup Makeup" class="era-img pinup-img">
+                </div>
+            </div>
+            <div class="decade-info">
+                <h2>1950s</h2>
+                <ul class="characteristics">
+                    <li><strong>Perfect Red Lips:</strong> Full, matte red lipstick was the signature look</li>
+                    <li><strong>Winged Eyeliner:</strong> Sharp, dramatic cat-eye flicks</li>
+                    <li><strong>Rosy Cheeks:</strong> Soft pink blush for a healthy, youthful glow</li>
+                    <li><strong>Defined Brows:</strong> Groomed, arched eyebrows framing the face</li>
+                </ul>
+                <div class="context">
+                    Post-war optimism brought glamorous, polished beauty. Inspired by Hollywood stars like Marilyn Monroe and Elizabeth Taylor, women embraced feminine, sophisticated makeup that emphasized classic beauty ideals.
+                </div>
+                <div class="navigation-buttons">
+                    <button class="nav-btn" onclick="prevDecade()">Previous</button>
+                    <button class="nav-btn" onclick="nextDecade()">Next Era</button>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="content-section" data-decade="1960s">
+            <div class="image-container">
+                <div class="makeup-image" style="background: linear-gradient(45deg, #000000, #FFFFFF);">
+                    <span>Mod Revolution<br>Dramatic Lashes & Pale Lips</span>
+                    <img src="images/60s.jpg" alt="1960s Mod Makeup" class="era-img sixties-img">
+                </div>
+            </div>
+            <div class="decade-info">
+                <h2>1960s</h2>
+                <ul class="characteristics">
+                    <li><strong>Dramatic Lashes:</strong> Heavy mascara, false eyelashes, and painted lower lashes</li>
+                    <li><strong>Pale Lips:</strong> Nude, white, or very light pink lipstick</li>
+                    <li><strong>Graphic Eyeliner:</strong> Bold, geometric lines and shapes</li>
+                    <li><strong>Monochromatic Eyes:</strong> Focus entirely on eye makeup</li>
+                </ul>
+                <div class="context">
+                    The Swinging Sixties brought youth culture and mod fashion. Twiggy and other models popularized doll-like eyes with exaggerated lashes, while lips took a backseat to dramatic eye makeup. This was makeup as art and rebellion.
+                </div>
+                <div class="navigation-buttons">
+                    <button class="nav-btn" onclick="prevDecade()">Previous</button>
+                    <button class="nav-btn" onclick="nextDecade()">Next Era</button>
+                </div>
+            </div>
+        </section>
+
+  
+        <section class="content-section" data-decade="1970s">
+            <div class="image-container">
+                <div class="makeup-image" style="background: linear-gradient(45deg, #8B4513, #DAA520);">
+                    <span>Natural Beauty<br>Earthy Tones & Bronzed Skin</span>
+                    <img src="images/70s.jpg" alt="1970s Natural Makeup" class="era-img seventies-img">
+                </div>
+            </div>
+            <div class="decade-info">
+                <h2>1970s</h2>
+                <ul class="characteristics">
+                    <li><strong>Bronzed Skin:</strong> Sun-kissed, golden complexions were coveted</li>
+                    <li><strong>Earth Tones:</strong> Browns, oranges, and warm golds on eyes</li>
+                    <li><strong>Natural Brows:</strong> Fuller, more natural-looking eyebrows</li>
+                    <li><strong>Glossy Lips:</strong> Clear gloss or natural tones replaced heavy lipstick</li>
+                </ul>
+                <div class="context">
+                    The disco era embraced natural beauty with a glamorous twist. Influenced by the counterculture movement and Studio 54, makeup became more relaxed and earthy, celebrating sun-kissed skin and effortless glamour.
+                </div>
+                <div class="navigation-buttons">
+                    <button class="nav-btn" onclick="prevDecade()">Previous</button>
+                    <button class="nav-btn" onclick="nextDecade()">Next Era</button>
+                </div>
+            </div>
+        </section>
+
+      
+        <section class="content-section" data-decade="1980s">
+            <div class="image-container">
+                <div class="makeup-image" style="background: linear-gradient(45deg, #FF00FF, #00FFFF, #FFFF00);">
+                    <span>More is More<br>Neon Colors & Bold Statements</span>
+                    <img src="images/80s.jpg" alt="1980s Bold Makeup" class="era-img eighties-img">
+                </div>
+            </div>
+            <div class="decade-info">
+                <h2>1980s</h2>
+                <ul class="characteristics">
+                    <li><strong>Bright Eyeshadow:</strong> Electric blues, hot pinks, and neon greens</li>
+                    <li><strong>Heavy Blush:</strong> Dramatic cheek color applied boldly</li>
+                    <li><strong>Bold Lips:</strong> Bright reds, fuchsias, and statement colors</li>
+                    <li><strong>Structured Brows:</strong> Full, defined, and perfectly shaped</li>
+                </ul>
+                <div class="context">
+                    The excess of the 80s extended to makeup with "more is more" philosophy. Influenced by MTV, pop stars, and power dressing, makeup became a form of self-expression with bright colors and dramatic application.
+                </div>
+                <div class="navigation-buttons">
+                    <button class="nav-btn" onclick="prevDecade()">Previous</button>
+                    <button class="nav-btn" onclick="nextDecade()">Next Era</button>
+                </div>
+            </div>
+        </section>
+
+  
+        <section class="content-section" data-decade="1990s">
+            <div class="image-container">
+                <div class="makeup-image" style="background: linear-gradient(45deg, #8B008B, #2F4F4F);">
+                    <span>Grunge & Minimalism<br>Dark Lips & Matte Skin</span>
+                    <img src="images/90s.jpg" alt="1990s Grunge Makeup" class="era-img nineties-img">
+                </div>
+            </div>
+            <div class="decade-info">
+                <h2>1990s</h2>
+                <ul class="characteristics">
+                    <li><strong>Dark Lip Colors:</strong> Deep burgundy, brown, and blackened reds</li>
+                    <li><strong>Matte Complexion:</strong> Flat, powder-finished skin</li>
+                    <li><strong>Thin Brows:</strong> Over-plucked, pencil-thin eyebrows</li>
+                    <li><strong>Smoky Eyes:</strong> Grunge-inspired dark, smudged eye makeup</li>
+                </ul>
+                <div class="context">
+                    The 90s brought rebellion against 80s excess. Grunge culture influenced darker, more alternative beauty looks, while minimalism also emerged as a counter-trend. Think Kate Moss and the rise of the "heroin chic" aesthetic.
+                </div>
+                <div class="navigation-buttons">
+                    <button class="nav-btn" onclick="prevDecade()">Previous</button>
+                    <button class="nav-btn" onclick="nextDecade()">Next Era</button>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="content-section" data-decade="2000s">
+            <div class="image-container">
+                <div class="makeup-image" style="background: linear-gradient(45deg, #FFB6C1, #87CEEB);">
+                    <span>Y2K Glam<br>Frosted Eyes & Glossy Lips</span>
+                    <img src="images/y2k.jpg" alt="2000s Y2K Makeup" class="era-img two-thousands-img">
+                </div>
+            </div>
+            <div class="decade-info">
+                <h2>2000s</h2>
+                <ul class="characteristics">
+                    <li><strong>Frosted Eyeshadow:</strong> Shimmery, metallic blues and silvers</li>
+                    <li><strong>Ultra Glossy Lips:</strong> Clear, pink, or frosted lip gloss</li>
+                    <li><strong>Body Glitter:</strong> Sparkles everywhere for that Y2K aesthetic</li>
+                    <li><strong>Heavy Concealer:</strong> Matte, heavily covered complexions</li>
+                </ul>
+                <div class="context">
+                    The new millennium brought futuristic beauty trends. Pop stars like Christina Aguilera and Britney Spears popularized frosted makeup, body glitter, and an overall "more is more" approach to glamour.
+                </div>
+                <div class="navigation-buttons">
+                    <button class="nav-btn" onclick="prevDecade()">Previous</button>
+                    <button class="nav-btn" onclick="nextDecade()">Next Era</button>
+                </div>
+            </div>
+        </section>
+
+      
+        <section class="content-section" data-decade="2010s">
+            <div class="image-container">
+                <div class="makeup-image" style="background: linear-gradient(45deg, #DDA0DD, #F0E68C);">
+                    <span>Contouring Era<br>Instagram Beauty</span>
+                    <img src="images/2010.jpg" alt="2010s Instagram Makeup" class="era-img tens-img">
+                </div>
+            </div>
+            <div class="decade-info">
+                <h2>2010s</h2>
+                <ul class="characteristics">
+                    <li><strong>Heavy Contouring:</strong> Dramatic face sculpting with highlight and shadow</li>
+                    <li><strong>Bold Brows:</strong> Full, blocky, heavily filled eyebrows</li>
+                    <li><strong>False Lashes:</strong> Dramatic, voluminous artificial lashes</li>
+                    <li><strong>Matte Lips:</strong> Long-wearing, full-coverage matte lipsticks</li>
+                </ul>
+                <div class="context">
+                    Social media revolutionized beauty. Instagram and YouTube tutorials made professional techniques accessible. Kim Kardashian and beauty influencers promoted heavily contoured, camera-ready makeup designed to look perfect online.
+                </div>
+                <div class="navigation-buttons">
+                    <button class="nav-btn" onclick="prevDecade()">Previous</button>
+                    <button class="nav-btn" onclick="nextDecade()">Next Era</button>
+                </div>
+            </div>
+        </section>
+
+    
+        <section class="content-section" data-decade="2020s">
+            <div class="image-container">
+                <div class="makeup-image" style="background: linear-gradient(45deg, #98FB98, #F5DEB3);">
+                    <span>Skin First<br>Natural & Inclusive Beauty</span>
+                    <img src="images/2020.jpg" alt="2020s Modern Makeup" class="era-img twenties-img">
+                </div>
+            </div>
+            <div class="decade-info">
+                <h2>2020s</h2>
+                <ul class="characteristics">
+                    <li><strong>Skin First:</strong> Focus on healthy, natural-looking skin</li>
+                    <li><strong>Dewy Complexion:</strong> Hydrated, glowing skin textures</li>
+                    <li><strong>Natural Brows:</strong> Feathery, soap brow techniques</li>
+                    <li><strong>Inclusive Shades:</strong> Makeup for every skin tone and identity</li>
+                </ul>
+                <div class="context">
+                    The current decade emphasizes authenticity and inclusivity. The pandemic shifted focus to skincare and natural beauty, while social movements pushed for representation across all identities. TikTok trends celebrate creativity and individuality.
+                </div>
+                <div class="navigation-buttons">
+                    <button class="nav-btn" onclick="prevDecade()">Previous</button>
+                    <button class="nav-btn" disabled>Next Era</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer id="restart-footer" onclick="restartJourney()">Restart Journey</footer>
+
+
+    <button class="sound-trigger" onclick="playSound()">🎵</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
