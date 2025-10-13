@@ -42,6 +42,7 @@ body {
 }
 
 #chorgClick {
+    /* background: red; */
     width: 6em;
     height: 4em;
     position: fixed;
