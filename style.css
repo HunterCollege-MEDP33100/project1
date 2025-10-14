@@ -1,0 +1,106 @@
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    background: #020024;
+    background: linear-gradient(0deg,rgba(2, 0, 36, 1) 0%, rgba(24, 24, 74, 1) 35%, rgba(153, 204, 193, 1) 100%);
+}
+
+p {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center; 
+    padding-bottom: 10%;
+}
+
+div {
+    display: flex;
+}
+
+.panel {
+    height: 100vh;
+}
+
+.Zoob { 
+    justify-content: center;
+    position: fixed;
+    left: 50%;
+    transform: translate(-50%, 0);
+    top: 25%;
+    height: 25vh;
+    width: auto;
+}
+
+.shirt {
+    justify-content: flex-start;
+    height: 12vh;
+    width: auto;
+}
+
+.pants {
+    justify-content: flex-end;
+    height: 15vh;
+    width: auto;
+}
+
+.helmet {
+    justify-content: flex-start;
+    height: 18vh;
+    width: auto;
+}
+
+.spaceSuit {
+    justify-content: flex-end;
+    height: 23vh;
+    width: auto;
+}
+
+.rocket {
+   justify-content: center;
+    height: 75vh;
+}
+
+.rocket2 {
+   justify-content: center;
+    height: 75vh;
+}
+
+.fire {
+    justify-content: center; 
+    height: 120vh;
+}
+
+.launch {
+    justify-content: center; 
+}
+
+button {
+background: #d93434;
+  background-image: -webkit-linear-gradient(top, #d93434, #8c1717);
+  background-image: -moz-linear-gradient(top, #d93434, #8c1717);
+  background-image: -ms-linear-gradient(top, #d93434, #8c1717);
+  background-image: -o-linear-gradient(top, #d93434, #8c1717);
+  background-image: linear-gradient(to bottom, #d93434, #8c1717);
+  -webkit-border-radius: 10;
+  -moz-border-radius: 10;
+  border-radius: 10px;
+  font-family: Arial;
+  color: #ffffff;
+  font-size: 25px;
+  padding: 15px 40px 15px 40px;
+  border: solid #ffffff 1px;
+  text-decoration: none;
+}
+
+button:hover {
+  background: #3cb0fd;
+  background-image: -webkit-linear-gradient(top, #3cb0fd, #3498db);
+  background-image: -moz-linear-gradient(top, #3cb0fd, #3498db);
+  background-image: -ms-linear-gradient(top, #3cb0fd, #3498db);
+  background-image: -o-linear-gradient(top, #3cb0fd, #3498db);
+  background-image: linear-gradient(to bottom, #3cb0fd, #3498db);
+  text-decoration: none;
+}
