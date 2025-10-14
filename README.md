@@ -2,7 +2,7 @@
 
 ## Live Demo
 
-- https://samcobty.github.io/project1/
+- https://samcobty.github.io/project1/index.html
 
 ## Project Overview
 
