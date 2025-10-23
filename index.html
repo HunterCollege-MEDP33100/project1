@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alien Quest</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbit&display=swap" rel="stylesheet">
+
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+</head>
+
+<body id="mainpage">
+    <div id="console"><img src="images/console.png"></div>
+    <div id="chorgClick"></div>
+    <div id="chorg"></div>
+    <div id="main_container">
+        <div class="spacer"></div>
+        <div id="intro">
+            <h1>ALIEN QUEST</h1>
+            <h2>SCROLL TO BEGIN</h2>
+        </div>
+        <div id="chorgintro">
+            <p id="directions1">This is Chorg.<br>&darr;</p>
+            <p id="directions2">Chorg is a friendly alien who snuck onto your spaceship. It seems he wants to go
+                somewhere, but you can't understand him.</p>
+            <p id="directions3">Where does Chorg want to go?</p>
+        </div>
+        <div id="options">
+            <div id="one" onpointerleave="chorgDefault()" class="planet">
+                <a href="planetOne.html"><img src="images/obj1.png"></a>
+            </div>
+            <div id="two" onpointerleave="chorgDefault()" class="planet">
+                <a href="planetTwo.html"><img src="images/obj2.png"></a>
+            </div>
+            <div id="three" onpointerleave="chorgDefault()" class="planet">
+                <a href="planetThree.html"><img src="images/obj3.png"></a>
+            </div>
+            <div id="four" onpointerleave="chorgDefault()" class="planet">
+                <a href="planetFour.html"><img src="images/obj4.png"></a>
+            </div>
+        </div>
+        <div id="mobspace" class="spacer"></div>
+        <script src="script.js"></script>
+</body>
+
+</html>
