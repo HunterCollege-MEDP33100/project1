@@ -1,45 +1,13 @@
 document.addEventListener("DOMContentLoaded", animation);
 
 function animation(){
-    /*gsap.from("#title", {
-        opacity: 0,
-        easein: 'power1,out',
-        duration: 1.5,
-    })
-
-    gsap.to('#title',{
-        y: 20,
-        ease: 'bounce.out',
-        duration: 1.5,
-    })
-
-    gsap.from("#subtitle", {
-        opacity: 0,
-        easein: 'power1,out',
-        duration: 2,
-    })
-    gsap.to("#title", {
-        y: -30,
-        opacity: 0,
-        duration: 1.5,
-        ease: "power1.in"
-    });
-
-    gsap.to("#subtitle", {
-        y: -20,
-        opacity: 0,
-        duration: 2,
-        ease: "power1.in",
-        delay: 0.5
-    });*/
 
     gsap.from("#title", {
         scale: 0.8,
         opacity: 0,
         duration: 1.5,
-        ease: "back.in(1.5)"
+        ease: "back.out(1.5)"
     });
-
     gsap.from("#subtitle", {
         scale: 0.8,
         opacity: 0,
@@ -59,30 +27,26 @@ function animation(){
     //LEFTOVERS
     gsap.from("#leftover_title", {
         opacity: 0,
-        easein: 'power1,out',
-        duration: 2.5,
-    })
+        y: -20,
+        duration: 1.5,
+        stagger: 0.3,
+        ease: "power1.out",
+    });
 
-    gsap.from("#leftover_title", {
-        x: 390,
-        duration: 2.5,
-    })
-
-    gsap.from("#leftover_subtitle", {
-        opacity: 0,
-        easein: 'power1,out',
-        duration: 4.5,
-    })
-
-    gsap.from("#leftover_subtitle", {
-        x: 390,
-        duration: 4.5,
-    })
 
     //CRISPER
+    gsap.from("#crisper_title", {
+        opacity: 0,
+        y: -20,
+        duration: 1.5,
+        stagger: 0.3,
+        ease: "power1.out",
+    });
+
+
     gsap.from("#faze_up", {
         opacity: 0,
-        easein: 'power1,out',
+        ease: 'power1,out',
         duration: 2.5,
     })
 
@@ -92,9 +56,17 @@ function animation(){
         duration: 2.5,
     })
     //TAKEOUT
+    gsap.from("#takeout_title", {
+        opacity: 0,
+        y: -20,
+        duration: 1.5,
+        stagger: 0.3,
+        ease: "power1.out",
+    });
+
     gsap.from("#t_subtitle", {
         opacity: 0,
-        easein: 'power1,out',
+        ease: 'power1,out',
         duration: 3.5,
     })
 
