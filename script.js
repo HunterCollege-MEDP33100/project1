@@ -55,6 +55,7 @@ function animation(){
         //ease: 'bounce.out',
         duration: 2.5,
     })
+    
     //TAKEOUT
     gsap.from("#takeout_title", {
         opacity: 0,
